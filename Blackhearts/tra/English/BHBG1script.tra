@@ -1249,13 +1249,13 @@
 @1362=~Let's just say, below my payrate. And besides, I have other priorities while I'm here. I can't go gallivanting about, hunting down small time criminals or pillaging demihumans.~
 @1363=~But why should I allow an opportunity slip through my fingers when I could pass it on to an aspiring young adventurer, looking to make their mark on the Realms as well as earn no small amount of gold?~
 @1364=~Yet you work for no lawful enforcement organization? I don't much like the sound of this! <CHARNAME>, I fear this could be vigilantism at best!~
-@1365=~I see. What would be my pay for pursing these on your behalf?~
+@1365=~I see. What would be my pay for pursuing these on your behalf?~
 @1366=~So am I supposed to just do your bounty work for you? I hardly see how that's much of a benefit to me.~
 @1367=~An interesting proposition. Alright, how do we start?~
 @1368=~Are my companion's concerns valid? Are these jobs might involve actions that would fall outside of the law?~
 @1369=~Tsch, paladins. As if the law was concerned with the good of people living in these backwaters. But no, if it's so important, I will not be asking you to pursue anything that would be flagrantly illegal or put you at odds with the Flaming Fist or other "lawful" organizations of the land.~
 @1370=~Hm. Thank you <CHARNAME> for following up with her on this. So long as these jobs of hers serve the greater good, I suppose I can see no harm in them. Perhaps we might even be able to use this chance to find those who have escaped lawful retribution and ensure they face Helm's judgment.~ 
-@1371=~What would be my pay for pursing these on your behalf?~
+@1371=~What would be my pay for pursuing these on your behalf?~
 @1372=~So am I supposed to just do your bounty work for you? I hardly see how that's much of a benefit to me.~
 @1373=~An interesting proposition. Alright, how do we start?~
 @1374=~Dependent on the bounty, obviously. As for your cut, I'd say that an eighty-twenty split in your favor would be more than fair. You are doing the work, after all. I will provide the bounties as well as any intel I've gathered on them.~
@@ -1295,7 +1295,7 @@
 @1408=~The family of the boy that was killed. Paupers, but well enough loved by their neighbors that they could raise a small sum of money to contract the services of at least novice bounty hunters. The bar pitched in as well.~
 @1409=~How many guards have you seen in town? Beregost is halfway between Amn and Baldur's Gate, and enjoys the protection of neither. It has no policing force besides a scant volunteer militia. No, this town depends on a little 'frontier justice' to deal with criminals.~
 @1410=~You are to deal with them. Beregost has no court or prison. Are you going to march them north to Baldur's Gate, where they've broken no laws and will likely be let out by an uncaring magister? Can you even get into Baldur's Gate currently?~
-@1411=~Besides, I doubt this group has the temprement to surrender without a fight. Go and confront them and make your decision then. Perhaps a creative solution will present itself to you. I doubt it, but it's your mission to execute.~
+@1411=~Besides, I doubt this group has the temperament to surrender without a fight. Go and confront them and make your decision then. Perhaps a creative solution will present itself to you. I doubt it, but it's your mission to execute.~
 @1412=~The lowest dregs of adventuring. In nearly every tavern across the face of Faerun, at one point or another, there has come together a few hopeful individuals of varied talents, looking to put their mark on the world. They form together and seek out danger and fame.~
 @1413=~Then there are those who are left behind, would-be heroes or villains that don't quite make the cut. Be it some combination of uselessness, stupidity, unsightliness, or (and most commonly) a simple lack of basic standards of hygiene.~
 @1414=~This group is composed of five of those individuals in addition to a gnoll that they thought would let them intimidate their way down the Sword Coast. A couple of them have some basic magical talents, but nothing extraordinary.~
@@ -1318,7 +1318,7 @@
 @1431=~Yes, in fact it is. I refuse to be demeaned by you.~
 @1432=~It doesn't matter what you call me.~
 @1433=~As we all do. I never imagined that peace had much of a chance with this particular bunch. Expect it in this line of work. These are not reasonable individuals.~
-@1434=~We are guided by Tempus. If trial by battle is demanded, we are't proud to serve.~
+@1434=~We are guided by Tempus. If trial by battle is demanded, we are proud to serve.~
 @1435=~You do have the helm there, I see. No, you don't have to give it to me. I asked for proof and to see it is good enough for me. Consider it a bonus. I'll inform my contacts that the bounty is fulfilled.~
 @1436=~Here is the sum I promised you. Count it all if you must, but do wait until after our business here has concluded. I'll not watch you pinch gold like a miser.~
 @1437= ~Eh, hold onta yer pantaloons, wench. I won't let ya stiff us a single gold. You go on and hash out your next business. I'll be over here countin'.~
@@ -1357,11 +1357,11 @@
 @1470=~Sorry, can I get a refresher on where to start looking?~
 @1471=~Nope, just passing by. Sorry for bothering you.~
 @1472=~Pup, you really should get in the habit of listening closer the first time. If you need information, go question the caravan workers at the Travenhurst manor on the north side of town. One of them might have seen where the marauders escaped to.~
-@1473=~Don't be ridiculous. You are killing bandits and making the Sword Coast a safer place. Why do you care who is putting up the money to do it? If it is your mission fight bandits, I'm sure you'll slaughter more than enough Chill to balance the karmic scales for helping them in this one minor instance.~
+@1473=~Don't be ridiculous. You are killing bandits and making the Sword Coast a safer place. Why do you care who is putting up the money to do it? If it is your mission to fight bandits, I'm sure you'll slaughter more than enough Chill to balance the karmic scales for helping them in this one minor instance.~
 @1474=~Though I care not say so, she makes her point finely. Tis more important that we do good, even if others of evil do benefit from it.~
 @1475=~Good point.~
 @1476=~I suppose...~
-@1477=~I am afraid that working for bandits, even tangentally, is not something I will compromise on.~
+@1477=~I am afraid that working for bandits, even tangentially, is not something I will compromise on.~
 @1478=~If it comforts your asinine moral standards, the money has already been paid. You're working for me, not for the Chill. Now, was there anything else?~
 @1479=~That is a symbol to the dead god Bhaal. Maybe the old man was an ex-cultist. You should get rid of it. You would not want another to find it and come to the belief that you are associated with such a dark god, even dead, would you?~
 @1480=~Interesting. So what now?~
@@ -1403,7 +1403,7 @@
 @1516=~What's the pay?~
 @1517=~Mmph. Yes, Necromancy is so... classless.~
 @1518=~*laughs* Yes, perhaps you should invest in a clip to pinch your nose shut? Necromancers will always have the advantage when they can use their stench against you.~
-@1519=~They are. Though you may have a working relationship established with the mayor, you'll still be working through me on this one. They want the fact that the depths of the mines are occupied again is being kept quiet, so don't go bumbling about talking about it. Not even the miners and guards in the upper levels have been made aware of it.~
+@1519=~They are. Though you may have a working relationship established with the mayor, you'll still be working through me on this one. They want the fact that the depths of the mines are occupied again to be kept quiet, so don't go bumbling around talking about it. Not even the miners and guards in the upper levels have been made aware of it.~
 @1520=~This mayor, Ghastkill, wants to avoid a bloodbath. And he's shrewd enough to know that sending in barely trained soldiers against a necromancer is essentially just gift wrapping them an army. So once again, it is up to a few more highly skilled individuals to save the day.~
 @1521=~Highly skilled? Watch it Illasera, I might think you're starting to get fond of me.~
 @1522=~That's all I need to know.~
@@ -1477,7 +1477,7 @@
 @1590=~My condolences. But do not let it intrude on your mission. I doubt the ogre's location is any more than coincidence.~
 @1591=~Greetings again my young hunter of men and monster. Do you have news of the oni and his books?~
 @1592=~I do. I was able to reason with the Gentleman and get him to leave the region. I've also retrieved the book our client asked for.~
-@1593=~Yes. I've slain the ogre-mage and retrieved the book he stole from him.~
+@1593=~Yes. I've slain the ogre-mage and retrieved the book he stole from her.~
 @1594=~You were? I see. That was not something I expected. I do not know if the client will be thrilled to hear it, but perhaps I will just leave that detail out. Killing him would have been simpler. Ah, but it hardly matters.~
 @1595=~Not all conflicts must be resolved with violence. I was glad that you were able to find an equitable outcome, <CHARNAME>.~
 @1596=~I am also not sure I agree with letting him go free after the crimes he committed. But perhaps it was better to demonstrate mercy in this case.~
